@@ -1,0 +1,31 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "arkrouter",
+  "name": "Arkrouter",
+  "version": "0.1.0",
+  "description": "Picks the agent, model and effort for each worker from your rules, your quota and how past runs went, and explains every choice in two lines. Community plugin, unofficial.",
+  "license": "MIT",
+  "engines": { "orca": ">=1.4.276" },
+  "pluginApi": 1,
+  "execution": "trusted-worker",
+  "main": "src/worker/main.mjs",
+  "capabilities": [{ "kind": "storage:own" }, { "kind": "agent:read" }],
+  "contributes": {
+    "hooks": [
+      { "event": "agent.launch.before", "onError": "pass" },
+      { "event": "agent.prompt.before", "onError": "pass" }
+    ],
+    "events": [{ "on": "agent.status.changed" }],
+    "panels": [
+      { "id": "router", "title": "Arkrouter", "icon": "gauge", "entry": "src/panel/panel.tsx", "ui": "components" }
+    ],
+    "commands": [
+      { "id": "openPanel", "title": "Arkrouter" }
+    ],
+    "statusBarItems": [
+      { "id": "router", "text": "Arkrouter", "icon": "gauge", "tone": "neutral", "tooltip": "Arkrouter quota", "command": "openPanel" }
+    ],
+    "mcpServers": [{ "name": "arkrouter", "url": "http://127.0.0.1:47632/mcp" }]
+  }
+}

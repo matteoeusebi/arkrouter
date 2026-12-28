@@ -1,0 +1,10 @@
+{"dispatch": "ctx_000000000001", "titolo": "Example build task", "ruolo": "sviluppatore", "modello": "gpt-test-1", "minuti": 12.5, "stato": "completed", "sforzo": "alto"}
+{"dispatch": "ctx_000000000002", "titolo": "Example build task", "ruolo": "sviluppatore", "modello": "gpt-test-1", "minuti": 0.4, "stato": "failed", "sforzo": "alto"}
+{"dispatch": "ctx_000000000003", "titolo": "Example review", "ruolo": "revisore della wiki", "modello": "claude-test-1", "minuti": 7.0, "stato": "completed", "sforzo": "medio", "pagella": {"veri": 3, "falsi": 1, "mancati": 0, "data": "2026-12-08"}}
+{"dispatch": "ctx_000000000004", "titolo": "Example check", "ruolo": "verificatore", "modello": "anthropic/claude-test-2", "minuti": 2.0, "stato": "completed", "sforzo": "?", "pagella": {"veri": 0, "falsi": 2, "mancati": 1, "data": "2026-12-09"}}
+{"dispatch": "ctx_000000000005", "titolo": "Example task", "ruolo": "?", "modello": "claude-test-1", "minuti": 4.1, "stato": "completed", "sforzo": "?"}
+{"dispatch": "ctx_000000000006", "pagella": {"veri": 1, "falsi": 0, "mancati": 0, "data": "2026-12-08"}}
+{"dispatch": "ctx_000000000007", "esito": "Example note"}
+{"dispatch": "ctx_000000000008", "titolo": "Example research", "ruolo": "ricercatore", "modello": "gemini-test-1", "minuti": 9.0, "stato": "completed", "sforzo": "basso"}
+{"dispatch": "ctx_000000000009", "titolo": "Example task", "ruolo": "autore", "modello": "unlisted-model-9", "minuti": 3.0, "stato": "completed", "sforzo": "medio"}
+not json at all

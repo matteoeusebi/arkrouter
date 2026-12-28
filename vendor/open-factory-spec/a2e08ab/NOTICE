@@ -1,0 +1,13 @@
+Open Factory Spec schemas, vendored unmodified.
+
+Pinned commit: a2e08ab586c0c962b19a74cec89781c8bd6f88fa
+Source: https://github.com/warpdotdev/open-factory-spec
+License: MIT. See LICENSE in this directory. Copyright (c) 2026 Warp.
+
+Files:
+- schemas/scorer.schema.json
+- schemas/benchmark-suite.schema.json
+- schemas/benchmark-task.schema.json
+- schemas/common.schema.json (loaded because the three schemas $ref it)
+
+Arkrouter vendors these four schemas only.

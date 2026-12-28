@@ -1,0 +1,8 @@
+{
+  "arms": [
+    { "agent": "claude", "model": "claude-sonnet-5-6", "effort": "medium" }
+  ],
+  "rules": { "differentFamily": false, "rollouts": false },
+  "credits": {},
+  "history": { "path": null }
+}

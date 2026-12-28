@@ -1,0 +1,4 @@
+yaml 2.9.1, ISC license (see LICENSE). Source: https://www.npmjs.com/package/yaml/v/2.9.1
+Orca only loads relative imports. Rebuild this ESM file from the locked package:
+npm ci
+npx esbuild@0.28.2 node_modules/yaml/browser/dist/index.js --bundle --platform=browser --format=esm --outfile=vendor/yaml/index.mjs

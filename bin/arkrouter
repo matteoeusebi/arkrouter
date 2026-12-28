@@ -1,0 +1,10 @@
+#!/bin/sh
+# One short command from any shell: arkrouter route|status|record|import|where.
+# Link it once: ln -s "<this folder>/arkrouter" ~/.local/bin/arkrouter
+src="$0"
+while [ -h "$src" ]; do
+  dir=$(cd "$(dirname "$src")" && pwd)
+  src=$(readlink "$src")
+  case "$src" in /*) ;; *) src="$dir/$src" ;; esac
+done
+exec node "$(cd "$(dirname "$src")" && pwd -P)/arkrouter.mjs" "$@"
